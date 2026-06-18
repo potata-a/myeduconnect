@@ -1,0 +1,12 @@
+{
+  "name": "myeduconnect-api",
+  "version": "1.0.0",
+  "description": "MyEduConnect REST API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "cors": "^2.8.5"
+  }
+}
